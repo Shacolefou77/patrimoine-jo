@@ -1873,4 +1873,6 @@ section[id] {
    jamais affichés plus grands que leur taille réelle, sinon ils deviennent flous */
 .activity-grid--carre .activity-col__image { aspect-ratio: 1 / 1; width: 100%; max-width: 296px; margin-left: auto; margin-right: auto; }
 img[src$="johan-accueil.jpg"], img[src$="johan-regard.jpg"] { object-position: 50% 10%; }
+.hero__photo:has(img[src$="johan-accueil.jpg"]) { max-width: 296px; justify-self: center; }
+.hero__photo img[src$="johan-accueil.jpg"] { height: auto; aspect-ratio: 3 / 5; }
 .split-block__photo img[src$="johan-regard.jpg"] { width: 100%; max-width: 302px; margin: 0 auto; }
