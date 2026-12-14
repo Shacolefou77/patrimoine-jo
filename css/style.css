@@ -1868,3 +1868,8 @@ section[id] {
 .alloc__row .quiz__mixbar i { background: var(--or); }
 .section__cta { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
 @media (max-width: 760px) { .alloc__body { grid-template-columns: minmax(0, 1fr); padding: 1.25rem; } .alloc__row { grid-template-columns: minmax(0, 1fr) 3rem; } .alloc__row span { grid-column: 1 / -1; } }
+
+/* Portraits de Johan : cadrage sur le visage, vignettes carrées */
+.activity-grid--carre .activity-col__image,
+.steps-grid--carre .step-card__image { aspect-ratio: 1 / 1; }
+img[src*="image/johan-"] { object-position: 50% 10%; }

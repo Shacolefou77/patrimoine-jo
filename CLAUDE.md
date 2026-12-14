@@ -7,18 +7,20 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Le site parle au **« je »** (Johan s'adresse directement au visiteur). « Nous » seulement pour « vous et moi ensemble ».
 - Aucune mention d'Æther sur ce site. **Euodia ne doit jamais apparaître.**
 - Logo : texte « Johan Demoncy / GESTION DE PATRIMOINE » en or (`assets/logo.svg`), favicon monogramme JD, image de partage `assets/og-image.png`.
-- Menu : Vos objectifs · Mes expertises · Outils (déroulant : Simulateurs, Test patrimonial, Quiz, Comparatif et allocation) · Articles · Qui suis-je ? (`qui-suis-je.html`, fusion des anciennes pages approche + à propos, qui redirigent) · Contact.
+- Menu : Qui suis-je ? (en premier, à gauche) · Vos objectifs · Mes expertises · Outils (déroulant : Simulateurs, Test patrimonial, Quiz, Comparatif et allocation) · Articles · Contact. `qui-suis-je.html` est la fusion des anciennes pages approche + à propos, qui redirigent.
 - Accueil : hero texte + photo de Johan, cartes objectifs avec phrase courte. « Développer son patrimoine » est devenu « Faire fructifier son épargne » (URL inchangée).
 - Inspiration structurelle : julienbrilland-patrimoine.fr (ami de Johan) — s'inspirer de la structure, jamais copier les textes.
 - Contact UNIQUEMENT via formulaire (aucune adresse e-mail affichée). `FORMSPREE_ENDPOINT` (js/form.js) à renseigner ; les demandes arrivent sur la boîte pro de Johan, jamais affichée.
 - Outils : `simulateurs.html` + `js/outils.js` (9 simulateurs ; barèmes IR 2026, donation/succession, plus-values en haut du fichier, à mettre à jour chaque année), `test-patrimonial.html` + `js/test-patrimonial.js`, `quiz-investisseur.html` + `js/quiz.js`, `comparatif-allocation.html` + `js/allocation.js`.
 - Aperçu privé pour Johan : artifact claude.ai slug 8c6afce0-d02e-4527-85f0-c3aff8fe13fd (republier les fichiers modifiés avant de pousser sur GitHub).
+- Portraits de Johan : `image/johan-*.jpg` (découpés d'une planche, environ 300 x 505 px, à remplacer par les originaux si disponibles). Vignettes carrées via `activity-grid--carre` / `steps-grid--carre`.
 - Articles : `articles.html` (modèle de carte en commentaire), un fichier par article dans `articles/`.
 
 ## Publication (décidé le 14/12/2026)
 - `main` = site en ligne, `brouillon` = version de travail. Pousser chaque modification sur `brouillon` et republier l'aperçu privé. Publier sur `main` seulement avec l'accord de Johan.
 - **Site volontairement non référencé tant que l'ORIAS n'est pas validé** : `<meta name="robots" content="noindex, nofollow">` sur toutes les pages (à mettre aussi sur toute nouvelle page), pas de ligne Sitemap dans `robots.txt`. Ne pas bloquer l'exploration dans `robots.txt`, sinon Google ne voit pas le noindex.
 - Une fois l'ORIAS validé : retirer le noindex (sauf pages de redirection), remettre la ligne `Sitemap: https://www.johandemoncy-patrimoine.fr/sitemap.xml`, compléter `mentions-legales.html`, la section « statut réglementé » de `qui-suis-je.html` et le pied de page.
+- **Avant toute publication sur `main`** : `qui-suis-je.html` contient le texte définitif préparé à l'avance « immatriculé au registre de l'ORIAS sous le numéro XXX et membre de l'ANACOFI ». Ne pas le mettre en ligne tant que ce n'est pas vrai et que le numéro n'est pas renseigné.
 - Le site Æther est en pause (hors ligne) pour le moment.
 
 ## Prochains ajouts possibles
