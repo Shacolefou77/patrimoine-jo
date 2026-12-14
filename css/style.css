@@ -1870,9 +1870,20 @@ section[id] {
 @media (max-width: 760px) { .alloc__body { grid-template-columns: minmax(0, 1fr); padding: 1.25rem; } .alloc__row { grid-template-columns: minmax(0, 1fr) 3rem; } .alloc__row span { grid-column: 1 / -1; } }
 
 /* Portraits de Johan : cadrage sur le visage */
-.activity-grid--carre .activity-col__image { aspect-ratio: 1 / 1; }
 img[src$="johan-accueil.jpg"], img[src$="johan-regard.jpg"] { object-position: 50% 10%; }
 /* Accueil : cadre plus étroit et plus haut, pour montrer le buste et dézoomer le visage */
 .hero__photo { max-width: 360px; justify-self: center; }
 .hero__photo img { height: auto; aspect-ratio: 3 / 5; }
 @media (max-width: 900px) { .hero__photo { max-width: 280px; } }
+
+/* Accueil : quatre atouts sans photo */
+.activity-grid--quatre { grid-template-columns: repeat(4, 1fr); gap: 2.5rem; }
+/* Accueil : cadre et sécurité */
+.cadre__label { text-align: center; color: var(--or) !important; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.75rem; }
+.cadre-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem; }
+.cadre-item { border-top: 2px solid var(--or); padding-top: 1.25rem; }
+.cadre-item h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+.cadre-item p { margin: 0; font-size: 0.95rem; }
+.cadre-item a { color: var(--or); }
+@media (max-width: 1000px) { .activity-grid--quatre, .cadre-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .activity-grid--quatre, .cadre-grid { grid-template-columns: 1fr; } }
