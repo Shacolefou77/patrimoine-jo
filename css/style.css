@@ -1872,3 +1872,7 @@ section[id] {
 /* Portraits de Johan : cadrage sur le visage */
 .activity-grid--carre .activity-col__image { aspect-ratio: 1 / 1; }
 img[src$="johan-accueil.jpg"], img[src$="johan-regard.jpg"] { object-position: 50% 10%; }
+/* Accueil : cadre plus étroit et plus haut, pour montrer le buste et dézoomer le visage */
+.hero__photo { max-width: 360px; justify-self: center; }
+.hero__photo img { height: auto; aspect-ratio: 3 / 5; }
+@media (max-width: 900px) { .hero__photo { max-width: 280px; } }
