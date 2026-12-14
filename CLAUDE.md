@@ -5,7 +5,7 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 
 ## Différences avec Æther (à respecter)
 - Le site parle au **« je »** (Johan s'adresse directement au visiteur). « Nous » seulement pour « vous et moi ensemble ».
-- Aucune mention d'Æther sur ce site. **Euodia ne doit jamais apparaître.**
+- Aucune mention d'Æther sur ce site. Le réseau professionnel auquel Johan est associé ne doit jamais être nommé, ni sur le site ni dans ce dépôt public.
 - Logo : texte « Johan Demoncy / GESTION DE PATRIMOINE » en or (`assets/logo.svg`), favicon monogramme JD, image de partage `assets/og-image.png`.
 - Menu : Qui suis-je ? (en premier, à gauche) · Vos objectifs · Mes expertises · Outils (déroulant : Simulateurs, Test patrimonial, Quiz, Comparatif et allocation) · Articles · Contact. `qui-suis-je.html` est la fusion des anciennes pages approche + à propos, qui redirigent.
 - Accueil : hero texte + photo de Johan, cartes objectifs avec phrase courte. « Développer son patrimoine » est devenu « Faire fructifier son épargne » (URL inchangée).
@@ -20,7 +20,7 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - `main` = site en ligne, `brouillon` = version de travail. Pousser chaque modification sur `brouillon` et republier l'aperçu privé. Publier sur `main` seulement avec l'accord de Johan.
 - **Site volontairement non référencé tant que l'ORIAS n'est pas validé** : `<meta name="robots" content="noindex, nofollow">` sur toutes les pages (à mettre aussi sur toute nouvelle page), pas de ligne Sitemap dans `robots.txt`. Ne pas bloquer l'exploration dans `robots.txt`, sinon Google ne voit pas le noindex.
 - Une fois l'ORIAS validé : retirer le noindex (sauf pages de redirection), remettre la ligne `Sitemap: https://www.johandemoncy-patrimoine.fr/sitemap.xml`, compléter `mentions-legales.html`, la section « statut réglementé » de `qui-suis-je.html` et le pied de page.
-- **Avant toute publication sur `main`** : `qui-suis-je.html` contient le texte définitif préparé à l'avance « immatriculé au registre de l'ORIAS sous le numéro XXX et membre de l'ANACOFI ». Ne pas le mettre en ligne tant que ce n'est pas vrai et que le numéro n'est pas renseigné.
+- Phrase demandée par Johan pour la section « statut réglementé » de `qui-suis-je.html`, à mettre dès que le numéro ORIAS est obtenu (pas avant) : « Je suis immatriculé au registre de l'ORIAS sous le numéro XXX et membre de l'ANACOFI. Cela vous garantit : ». En attendant : « en cours ».
 - Le site Æther est en pause (hors ligne) pour le moment.
 
 ## Prochains ajouts possibles
