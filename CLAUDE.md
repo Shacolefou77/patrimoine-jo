@@ -8,11 +8,12 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Aucune mention d'Æther sur ce site. **Euodia ne doit jamais apparaître.**
 - Logo : texte « Johan Demoncy / GESTION DE PATRIMOINE » en or (`assets/logo.svg`), favicon monogramme JD, image de partage `assets/og-image.png`.
 - Menu : Vos objectifs · Mes expertises · Mon approche · À propos (`a-propos.html`) · Contact.
-- E-mail et formulaire Formspree : `EMAIL_A_DEFINIR` et `FORMSPREE_ENDPOINT` (js/form.js) à renseigner.
+- Contact UNIQUEMENT via formulaire (aucune adresse e-mail affichée). `FORMSPREE_ENDPOINT` (js/form.js) à renseigner ; les demandes arrivent sur la boîte pro de Johan, jamais affichée.
+- Outils : `outils.html` + `js/outils.js` (barème IR 2026 en haut du fichier, à mettre à jour chaque année), `quiz-investisseur.html` + `js/quiz.js`.
+- Articles : `articles.html` (modèle de carte en commentaire), un fichier par article dans `articles/`.
 
-## Prochains ajouts prévus
-- Outils de simulation (ex. épargne, retraite, impôt).
-- Rubrique « Articles » pour republier les posts LinkedIn de Johan.
+## Prochains ajouts possibles
+- Plus de simulateurs (succession, plus-value immobilière, frais…), premiers articles LinkedIn.
 
 ---
 ## Contexte hérité du projet Æther (charte, voix, clientèle)

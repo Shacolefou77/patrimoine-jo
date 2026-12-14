@@ -1694,3 +1694,86 @@ section[id] {
     display: none;
   }
 }
+
+/* ============================================================
+   NAV : 7 entrées, on resserre sur écrans moyens
+   ============================================================ */
+.site-nav__link { white-space: nowrap; }
+@media (max-width: 1400px) and (min-width: 901px) {
+  .site-nav__list { gap: 1.3rem; }
+  .site-header__logo img { height: 56px; }
+}
+@media (max-width: 1150px) and (min-width: 901px) {
+  .site-nav__list { gap: 0.95rem; }
+  .site-nav__link { font-size: 0.82rem; }
+  .site-nav__link--cta { padding: 0.5rem 0.9rem; font-size: 0.75rem; }
+  .site-header__logo img { height: 44px; }
+}
+
+/* ============================================================
+   OUTILS / SIMULATEURS
+   ============================================================ */
+.sim-tabs { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 3rem; }
+.sim-tabs a { border: 1px solid var(--bleu-marine); color: var(--bleu-marine); padding: 0.55rem 1.1rem; font-size: 0.9rem; text-decoration: none; transition: background var(--transition), color var(--transition); }
+.sim-tabs a:hover { background: var(--bleu-marine); color: var(--blanc); }
+.sim { padding: 3rem 0; border-top: 1px solid #e4e1da; scroll-margin-top: calc(var(--header-height) + 1rem); }
+.sim__title { font-family: var(--font-titres); color: var(--bleu-marine); font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 0.5rem; }
+.sim__intro { max-width: 70ch; color: #444; margin-bottom: 2rem; }
+.sim__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.sim__form { display: grid; gap: 1.1rem; }
+.sim__form label { display: grid; gap: 0.4rem; font-size: 0.9rem; font-weight: 500; color: var(--bleu-marine); }
+.sim__form input, .sim__form select { font: inherit; font-size: 1rem; padding: 0.75rem 0.9rem; border: 1px solid #cfcac0; background: var(--blanc); color: var(--noir); border-radius: 0; min-height: 48px; }
+.sim__form input:focus, .sim__form select:focus { outline: 2px solid var(--or); outline-offset: 1px; border-color: var(--or); }
+.sim__result { background: var(--bleu-marine); color: var(--blanc); padding: 2rem; }
+.sim__big span { display: block; font-family: var(--font-titres); color: var(--or); font-size: clamp(2.2rem, 5vw, 3rem); line-height: 1.1; }
+.sim__big small { font-size: 0.9rem; opacity: 0.8; }
+.sim__list { margin: 1.5rem 0 0; display: grid; gap: 0.7rem; }
+.sim__list div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 0.7rem; }
+.sim__list dt { opacity: 0.85; }
+.sim__list dd { margin: 0; font-weight: 500; text-align: right; }
+.sim__bar { display: flex; height: 12px; margin-top: 1.5rem; background: rgba(255,255,255,0.1); }
+.sim__bar span { display: block; height: 100%; transition: width 0.3s ease; }
+.sim__bar [data-bar="verse"], .dot--verse { background: #8d9ab8; }
+.sim__bar [data-bar="gains"], .dot--gains { background: var(--or); }
+.dot { display: inline-block; width: 10px; height: 10px; margin-right: 0.5rem; vertical-align: middle; }
+.sim__note { font-size: 0.85rem; color: #666; margin-top: 1.25rem; max-width: 80ch; }
+.sim__disclaimer { font-size: 0.85rem; color: #666; border-top: 1px solid #e4e1da; padding-top: 1.5rem; }
+@media (max-width: 800px) { .sim__grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } .sim__result { padding: 1.5rem; } }
+
+/* ============================================================
+   QUIZ INVESTISSEUR
+   ============================================================ */
+.quiz { max-width: 760px; }
+.quiz__progress { height: 4px; background: #e4e1da; margin-bottom: 2rem; }
+.quiz__progress span { display: block; height: 100%; background: var(--or); transition: width 0.3s ease; }
+.quiz__count { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: #777; margin-bottom: 0.5rem; }
+.quiz__question { font-family: var(--font-titres); color: var(--bleu-marine); font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 1.5rem; }
+.quiz__answers { display: grid; gap: 0.75rem; }
+.quiz__answer { font: inherit; text-align: left; padding: 1rem 1.25rem; min-height: 52px; background: var(--blanc); border: 1px solid #cfcac0; color: var(--noir); cursor: pointer; transition: border-color var(--transition), background var(--transition); }
+.quiz__answer:hover, .quiz__answer:focus-visible, .quiz__answer.is-selected { border-color: var(--or); background: #faf7f0; outline: none; }
+.quiz__back { margin-top: 1.5rem; background: none; border: 0; color: var(--bleu-marine); font: inherit; font-size: 0.9rem; cursor: pointer; padding: 0.5rem 0; }
+.quiz__profile { font-family: var(--font-titres); color: var(--or); font-size: clamp(2.2rem, 5vw, 3rem); margin-bottom: 1rem; }
+.quiz__mix { display: grid; gap: 0.6rem; margin: 1.5rem 0; }
+.quiz__mixrow { display: grid; grid-template-columns: 7rem minmax(0, 1fr) 3.5rem; gap: 0.75rem; align-items: center; font-size: 0.95rem; }
+.quiz__mixbar { height: 12px; background: #e4e1da; }
+.quiz__mixbar i { display: block; height: 100%; background: var(--bleu-marine); }
+.quiz__mixrow b { text-align: right; font-weight: 500; }
+.quiz__actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.btn--ghost { background: transparent; color: var(--bleu-marine); border-color: var(--bleu-marine); cursor: pointer; font: inherit; }
+
+/* ============================================================
+   ARTICLES
+   ============================================================ */
+.articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 2rem; }
+.articles-grid:has(.article-card) + .articles-empty { display: none; }
+.article-card { border-top: 2px solid var(--or); padding-top: 1.25rem; }
+.article-card__meta { font-size: 0.85rem; color: #777; }
+.article-card__title { font-family: var(--font-titres); font-size: 1.4rem; margin: 0.4rem 0 0.75rem; }
+.article-card__title a { color: var(--bleu-marine); text-decoration: none; }
+.article-card__link { color: var(--bleu-marine); font-weight: 500; }
+.articles-empty { max-width: 640px; }
+.articles-empty h2 { font-family: var(--font-titres); color: var(--bleu-marine); margin-bottom: 1rem; }
+.articles-empty p { margin-bottom: 1.5rem; }
+
+.quiz [hidden] { display: none !important; }
+.quiz { scroll-margin-top: calc(var(--header-height) + 1rem); }
