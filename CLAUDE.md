@@ -1,6 +1,6 @@
 # CLAUDE.md — Site personnel de Johan Demoncy
 
-Site vitrine personnel : **www.johandemoncy-patrimoine.fr** (domaine OVH, hébergé sur GitHub Pages, dépôt `Shacolefou77/johandemoncy-patrimoine`).
+Site vitrine personnel : **www.johandemoncy-patrimoine.fr** (domaine OVH, hébergé sur GitHub Pages, dépôt `Shacolefou77/patrimoine-jo`).
 Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolefou77/aether-gestion-privee`, qui reste en ligne séparément).
 
 ## Différences avec Æther (à respecter)
