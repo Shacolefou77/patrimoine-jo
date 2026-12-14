@@ -21,6 +21,8 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - **Site volontairement non référencé tant que l'ORIAS n'est pas validé** : `<meta name="robots" content="noindex, nofollow">` sur toutes les pages (à mettre aussi sur toute nouvelle page), pas de ligne Sitemap dans `robots.txt`. Ne pas bloquer l'exploration dans `robots.txt`, sinon Google ne voit pas le noindex.
 - Une fois l'ORIAS validé : retirer le noindex (sauf pages de redirection), remettre la ligne `Sitemap: https://www.johandemoncy-patrimoine.fr/sitemap.xml`, compléter `mentions-legales.html`, la section « statut réglementé » de `qui-suis-je.html` et le pied de page.
 - Phrase demandée par Johan pour la section « statut réglementé » de `qui-suis-je.html`, à mettre dès que le numéro ORIAS est obtenu (pas avant) : « Je suis immatriculé au registre de l'ORIAS sous le numéro XXX et membre de l'ANACOFI. Cela vous garantit : ». En attendant : « en cours ».
+- **Calendrier (Johan, 14/12/2026)** : création de l'entreprise en janvier 2027 (Kbis, SIREN), immatriculation ORIAS vers février-mars 2027. Compléter alors les mentions légales et le statut. D'ici là : travailler les contenus, site en ligne mais non référencé.
+- Bloc « Mes clients en parlent le mieux » de l'accueil masqué (en commentaire dans `index.html`) jusqu'aux premiers vrais avis.
 - Le site Æther est en pause (hors ligne) pour le moment.
 
 ## Prochains ajouts possibles
