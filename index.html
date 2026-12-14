@@ -74,9 +74,10 @@
         "itemListElement": [
           {"@type": "SiteNavigationElement", "position": 1, "name": "Vos objectifs", "url": "https://www.johandemoncy-patrimoine.fr/objectifs/bilan-patrimonial.html"},
           {"@type": "SiteNavigationElement", "position": 2, "name": "Mes expertises", "url": "https://www.johandemoncy-patrimoine.fr/expertises.html"},
-          {"@type": "SiteNavigationElement", "position": 3, "name": "Mon approche", "url": "https://www.johandemoncy-patrimoine.fr/approche.html"},
-          {"@type": "SiteNavigationElement", "position": 4, "name": "À propos", "url": "https://www.johandemoncy-patrimoine.fr/a-propos.html"},
-          {"@type": "SiteNavigationElement", "position": 5, "name": "Contact", "url": "https://www.johandemoncy-patrimoine.fr/contact.html"}
+          {"@type": "SiteNavigationElement", "position": 3, "name": "Outils", "url": "https://www.johandemoncy-patrimoine.fr/simulateurs.html"},
+          {"@type": "SiteNavigationElement", "position": 4, "name": "Articles", "url": "https://www.johandemoncy-patrimoine.fr/articles.html"},
+          {"@type": "SiteNavigationElement", "position": 5, "name": "Qui suis-je ?", "url": "https://www.johandemoncy-patrimoine.fr/qui-suis-je.html"},
+          {"@type": "SiteNavigationElement", "position": 6, "name": "Contact", "url": "https://www.johandemoncy-patrimoine.fr/contact.html"}
         ]
       }
     ]
@@ -108,8 +109,8 @@
               </li>
               <li>
                 <a href="objectifs/developper-patrimoine.html">
-                  <strong>Investir et développer son patrimoine</strong>
-                  <span>Faire fructifier un capital et construire votre patrimoine sur la durée.</span>
+                  <strong>Faire fructifier son épargne</strong>
+                  <span>Placer votre épargne pour qu'elle travaille vraiment, sur la durée.</span>
                 </a>
               </li>
               <li>
@@ -185,10 +186,37 @@
               </li>
             </ul>
           </li>
-          <li class="site-nav__item"><a href="approche.html" class="site-nav__link">Mon approche</a></li>
-          <li class="site-nav__item"><a href="outils.html" class="site-nav__link">Outils</a></li>
+          <li class="site-nav__item site-nav__item--has-dropdown">
+            <a href="simulateurs.html" class="site-nav__link">Outils</a>
+            <ul class="site-nav__dropdown site-nav__dropdown--mega">
+              <li>
+                <a href="simulateurs.html">
+                  <strong>Simulateurs</strong>
+                  <span>Impôt, PER, épargne, crédit, donation, succession, plus-value immobilière…</span>
+                </a>
+              </li>
+              <li>
+                <a href="test-patrimonial.html">
+                  <strong>Test patrimonial gratuit</strong>
+                  <span>7 questions pour repérer vos 3 priorités du moment.</span>
+                </a>
+              </li>
+              <li>
+                <a href="quiz-investisseur.html">
+                  <strong>Quiz investisseur</strong>
+                  <span>Prudent, équilibré ou dynamique&nbsp;? Découvrez votre profil.</span>
+                </a>
+              </li>
+              <li>
+                <a href="comparatif-allocation.html">
+                  <strong>Comparatif et allocation</strong>
+                  <span>Conseiller, banque ou plateforme&nbsp;? Et des exemples de répartition par profil.</span>
+                </a>
+              </li>
+            </ul>
+          </li>
           <li class="site-nav__item"><a href="articles.html" class="site-nav__link">Articles</a></li>
-          <li class="site-nav__item"><a href="a-propos.html" class="site-nav__link">À propos</a></li>
+          <li class="site-nav__item"><a href="qui-suis-je.html" class="site-nav__link">Qui suis-je&nbsp;?</a></li>
           <li class="site-nav__item"><a href="contact.html" class="site-nav__link site-nav__link--cta">Contact</a></li>
         </ul>
       </nav>
@@ -197,11 +225,22 @@
 
   <main>
 
-    <section class="hero">
-      <div class="container">
-        <h1 class="hero__title">Votre patrimoine a besoin d'un horizon à sa mesure.</h1>
-        <p class="hero__subtitle">Un interlocuteur unique et indépendant pour l'ensemble de vos objectifs patrimoniaux. Je vous donne accès aux meilleurs placements et financements : assurance vie, SCPI, produits structurés, défiscalisation.</p>
-        <a href="contact.html" class="btn">Réserver un appel découverte gratuit</a>
+    <section class="hero hero--split">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Gestion de patrimoine à Nantes · en visio partout en France</p>
+          <h1 class="hero__title">Un seul conseiller pour <em>tout</em> votre patrimoine.</h1>
+          <p class="hero__subtitle">Épargne, placements, fiscalité, retraite, transmission&nbsp;: je vous aide à y voir clair et je construis avec vous une stratégie à votre mesure. Indépendant, je choisis vos solutions parmi tout le marché, pas dans un catalogue maison.</p>
+          <div class="hero__actions">
+            <a href="test-patrimonial.html" class="btn">Test patrimonial gratuit</a>
+            <a href="contact.html" class="btn btn--outline-light">Prendre rendez-vous</a>
+          </div>
+          <p class="hero__note">Premier échange de 30 minutes offert, sans engagement&nbsp;: à Nantes ou en visio.</p>
+        </div>
+        <div class="hero__photo">
+          <img src="image/johan-demoncy.png" alt="Johan Demoncy, conseiller en gestion de patrimoine indépendant" width="1024" height="1024">
+          <span class="hero__badge"><i></i>Disponible pour un premier échange</span>
+        </div>
       </div>
     </section>
 
@@ -267,7 +306,7 @@
           </div>
         </div>
         <div class="section__cta">
-          <a href="approche.html" class="btn">En savoir plus sur mon approche</a>
+          <a href="qui-suis-je.html#methode" class="btn">En savoir plus sur mon approche</a>
         </div>
       </div>
     </section>
@@ -281,7 +320,7 @@
           <div class="johan-block__text">
             <h2>Qui suis-je&nbsp;?</h2>
             <p>Je m'appelle Johan Demoncy. Diplômé d'Audencia et d'un MBA en ingénierie patrimoniale, je me suis installé à mon compte pour mettre la haute technicité financière au service de tous, car chacun a le droit à une gestion digne des plus grands cabinets privés. Mon engagement : rompre avec les solutions génériques pour bâtir avec vous une stratégie véritablement sur-mesure, car ce que vous avez construit mérite d'être protégé avec la même exigence que celle que vous avez investie pour le bâtir.</p>
-            <a href="a-propos.html" class="btn">En savoir plus sur moi</a>
+            <a href="qui-suis-je.html" class="btn">En savoir plus sur moi</a>
           </div>
         </div>
       </div>
@@ -294,38 +333,42 @@
         <div class="objectifs-grid">
           <a href="objectifs/bilan-patrimonial.html" class="objectif-card">
             <h3>Faire un bilan de son patrimoine</h3>
-            <span class="objectif-card__arrow">→</span>
-          </a>
-          <a href="objectifs/investir-capital.html" class="objectif-card">
-            <h3>Investir un capital</h3>
+            <p>Comprendre où vous en êtes pour mieux décider de la suite.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/developper-patrimoine.html" class="objectif-card">
-            <h3>Développer son patrimoine</h3>
+            <h3>Faire fructifier son épargne</h3>
+            <p>Placer votre épargne pour qu'elle travaille vraiment, sur la durée.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/preparer-retraite.html" class="objectif-card">
             <h3>Préparer sa retraite</h3>
+            <p>Anticiper aujourd'hui pour préserver votre niveau de vie demain.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/financer-projet.html" class="objectif-card">
             <h3>Financer un projet</h3>
+            <p>Mobiliser les bons leviers pour réaliser un projet de vie ou d'investissement.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/optimiser-fiscalite.html" class="objectif-card">
             <h3>Optimiser sa fiscalité</h3>
+            <p>Réduire votre pression fiscale, dans le strict respect de la loi.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/investir-immobilier.html" class="objectif-card">
             <h3>Investir dans l'immobilier</h3>
+            <p>Construire un patrimoine tangible, générateur de revenus, dans la durée.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/succession-transmission.html" class="objectif-card">
             <h3>Préparer sa succession et sa transmission</h3>
+            <p>Organiser dès aujourd'hui la transmission de ce que vous avez bâti.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
           <a href="objectifs/revenus-complementaires.html" class="objectif-card">
             <h3>Générer des revenus complémentaires</h3>
+            <p>Constituer une source de revenus régulière, en complément de vos revenus actuels.</p>
             <span class="objectif-card__arrow">→</span>
           </a>
         </div>
@@ -405,10 +448,11 @@
         <h2 class="section__title">Faites vos premiers calculs</h2>
         <p class="section__lead">Des outils gratuits pour vous faire une idée en quelques secondes, avant d'en parler ensemble.</p>
         <nav class="sim-tabs" aria-label="Outils">
-          <a href="outils.html#impot">Estimer mon impôt</a>
-          <a href="outils.html#per">Économie d'impôt PER</a>
-          <a href="outils.html#epargne">Faire grandir mon épargne</a>
-          <a href="outils.html#credit">Mensualité de crédit</a>
+          <a href="simulateurs.html#impot">Estimer mon impôt</a>
+          <a href="simulateurs.html#per">Économie d'impôt PER</a>
+          <a href="simulateurs.html#epargne">Faire grandir mon épargne</a>
+          <a href="simulateurs.html#credit">Mensualité de crédit</a>
+          <a href="test-patrimonial.html">Test patrimonial gratuit</a>
           <a href="quiz-investisseur.html">Quel investisseur suis-je&nbsp;?</a>
         </nav>
       </div>

@@ -7,9 +7,12 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Le site parle au **« je »** (Johan s'adresse directement au visiteur). « Nous » seulement pour « vous et moi ensemble ».
 - Aucune mention d'Æther sur ce site. **Euodia ne doit jamais apparaître.**
 - Logo : texte « Johan Demoncy / GESTION DE PATRIMOINE » en or (`assets/logo.svg`), favicon monogramme JD, image de partage `assets/og-image.png`.
-- Menu : Vos objectifs · Mes expertises · Mon approche · À propos (`a-propos.html`) · Contact.
+- Menu : Vos objectifs · Mes expertises · Outils (déroulant : Simulateurs, Test patrimonial, Quiz, Comparatif et allocation) · Articles · Qui suis-je ? (`qui-suis-je.html`, fusion des anciennes pages approche + à propos, qui redirigent) · Contact.
+- Accueil : hero texte + photo de Johan, cartes objectifs avec phrase courte. « Développer son patrimoine » est devenu « Faire fructifier son épargne » (URL inchangée).
+- Inspiration structurelle : julienbrilland-patrimoine.fr (ami de Johan) — s'inspirer de la structure, jamais copier les textes.
 - Contact UNIQUEMENT via formulaire (aucune adresse e-mail affichée). `FORMSPREE_ENDPOINT` (js/form.js) à renseigner ; les demandes arrivent sur la boîte pro de Johan, jamais affichée.
-- Outils : `outils.html` + `js/outils.js` (barème IR 2026 en haut du fichier, à mettre à jour chaque année), `quiz-investisseur.html` + `js/quiz.js`.
+- Outils : `simulateurs.html` + `js/outils.js` (9 simulateurs ; barèmes IR 2026, donation/succession, plus-values en haut du fichier, à mettre à jour chaque année), `test-patrimonial.html` + `js/test-patrimonial.js`, `quiz-investisseur.html` + `js/quiz.js`, `comparatif-allocation.html` + `js/allocation.js`.
+- Aperçu privé pour Johan : artifact claude.ai slug 8c6afce0-d02e-4527-85f0-c3aff8fe13fd (republier les fichiers modifiés avant de pousser sur GitHub).
 - Articles : `articles.html` (modèle de carte en commentaire), un fichier par article dans `articles/`.
 
 ## Prochains ajouts possibles

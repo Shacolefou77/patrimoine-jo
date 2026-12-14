@@ -6,16 +6,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.johandemoncy-patrimoine.fr/approche.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.johandemoncy-patrimoine.fr/a-propos.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://www.johandemoncy-patrimoine.fr/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -96,15 +86,27 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.johandemoncy-patrimoine.fr/outils.html</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
     <loc>https://www.johandemoncy-patrimoine.fr/quiz-investisseur.html</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.johandemoncy-patrimoine.fr/articles.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.johandemoncy-patrimoine.fr/qui-suis-je.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.johandemoncy-patrimoine.fr/simulateurs.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.johandemoncy-patrimoine.fr/test-patrimonial.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.johandemoncy-patrimoine.fr/comparatif-allocation.html</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
