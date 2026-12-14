@@ -14,7 +14,7 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Outils : `simulateurs.html` + `js/outils.js` (9 simulateurs ; barèmes IR 2026, donation/succession, plus-values en haut du fichier, à mettre à jour chaque année), `test-patrimonial.html` + `js/test-patrimonial.js`, `quiz-investisseur.html` + `js/quiz.js`, `comparatif-allocation.html` + `js/allocation.js`.
 - Aperçu privé pour Johan : artifact claude.ai slug 8c6afce0-d02e-4527-85f0-c3aff8fe13fd (republier les fichiers modifiés avant de pousser sur GitHub).
 - Portraits de Johan : seulement trois (choix de Johan) : `johan-demoncy.png` (base), `johan-accueil.jpg` (première photo de l'accueil) et `johan-regard.jpg` (Interlocuteur unique et Pourquoi je fais ce métier). Versions haute définition fournies par Johan le 14/12/2026 (environ 960 px de large).
-- Articles : `articles.html` (modèle de carte en commentaire), un fichier par article dans `articles/`.
+- Articles : `articles.html`, une carte (résumé + lien) par article publié sur LinkedIn, le plus récent en premier.
 
 ## Publication (décidé le 14/12/2026)
 - `main` = site en ligne, `brouillon` = version de travail. Pousser chaque modification sur `brouillon` et republier l'aperçu privé. Publier sur `main` seulement avec l'accord de Johan.
