@@ -15,6 +15,12 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Aperçu privé pour Johan : artifact claude.ai slug 8c6afce0-d02e-4527-85f0-c3aff8fe13fd (republier les fichiers modifiés avant de pousser sur GitHub).
 - Articles : `articles.html` (modèle de carte en commentaire), un fichier par article dans `articles/`.
 
+## Publication (décidé le 14/12/2026)
+- `main` = site en ligne, `brouillon` = version de travail. Pousser chaque modification sur `brouillon` et republier l'aperçu privé. Publier sur `main` seulement avec l'accord de Johan.
+- **Site volontairement non référencé tant que l'ORIAS n'est pas validé** : `<meta name="robots" content="noindex, nofollow">` sur toutes les pages (à mettre aussi sur toute nouvelle page), pas de ligne Sitemap dans `robots.txt`. Ne pas bloquer l'exploration dans `robots.txt`, sinon Google ne voit pas le noindex.
+- Une fois l'ORIAS validé : retirer le noindex (sauf pages de redirection), remettre la ligne `Sitemap: https://www.johandemoncy-patrimoine.fr/sitemap.xml`, compléter `mentions-legales.html`, la section « statut réglementé » de `qui-suis-je.html` et le pied de page.
+- Le site Æther est en pause (hors ligne) pour le moment.
+
 ## Prochains ajouts possibles
 - Plus de simulateurs (succession, plus-value immobilière, frais…), premiers articles LinkedIn.
 

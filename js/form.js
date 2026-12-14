@@ -5,8 +5,8 @@
   // === ENDPOINT À CONFIGURER ===
   // Pour activer l'envoi réel, créez un compte gratuit sur https://formspree.io
   // et remplacez la valeur ci-dessous par votre endpoint Formspree.
-  // Tant que cette valeur n'est pas modifiée, le formulaire affiche la page
-  // de confirmation sans envoyer réellement les données.
+  // Tant que cette valeur est vide, le formulaire affiche un message d'erreur :
+  // on ne confirme jamais une demande qui n'a pas été envoyée.
   const FORMSPREE_ENDPOINT = ''; // À RENSEIGNER avec le nouveau formulaire Formspree
 
   const FLOWS = {
@@ -166,6 +166,17 @@
 
   // === SOUMISSION ===
   function submitForm() {
+    const errorMsg = document.getElementById('form-error');
+    const sendBtn = form.querySelector('[data-slide="coordonnees"] .form-next');
+    if (errorMsg) errorMsg.hidden = true;
+
+    // En cas d'échec : on reste sur les coordonnées, réponses conservées
+    function showError() {
+      state.index = state.flow.length - 1;
+      if (sendBtn) sendBtn.disabled = false;
+      if (errorMsg) errorMsg.hidden = false;
+    }
+
     // Construire un message texte lisible pour Johan
     const message = formatMessage(state.answers);
 
@@ -182,19 +193,19 @@
         message: message,
         _subject: 'Nouvelle demande de contact, site Johan Demoncy',
       };
+      if (sendBtn) sendBtn.disabled = true; // évite un double envoi
       fetch(FORMSPREE_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(payload),
       })
-        .then((r) => showSuccess())
-        .catch(() => showSuccess()); // même en cas d'erreur, on confirme à l'utilisateur
+        .then((r) => {
+          if (!r.ok) throw new Error('Envoi refusé : ' + r.status);
+          showSuccess();
+        })
+        .catch(showError);
     } else {
-      // Mode démo : pas d'envoi réel, on affiche juste la confirmation
-      console.log('=== Données collectées (démo, aucun envoi) ===');
-      console.log(state.answers);
-      console.log(message);
-      showSuccess();
+      showError();
     }
   }
 

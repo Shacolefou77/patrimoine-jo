@@ -494,6 +494,14 @@ img {
   line-height: 1.6;
 }
 
+.form-error {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid #a33a2c;
+  background: #fbf1ef;
+  color: #7d2a1f;
+}
+
 .form-success {
   text-align: center;
   padding: 3rem 0;
