@@ -13,7 +13,7 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Contact UNIQUEMENT via formulaire (aucune adresse e-mail affichée). `FORMSPREE_ENDPOINT` (js/form.js) à renseigner ; les demandes arrivent sur la boîte pro de Johan, jamais affichée.
 - Outils : `simulateurs.html` + `js/outils.js` (9 simulateurs ; barèmes IR 2026, donation/succession, plus-values en haut du fichier, à mettre à jour chaque année), `test-patrimonial.html` + `js/test-patrimonial.js`, `quiz-investisseur.html` + `js/quiz.js`, `comparatif-allocation.html` + `js/allocation.js`.
 - Aperçu privé pour Johan : artifact claude.ai slug 8c6afce0-d02e-4527-85f0-c3aff8fe13fd (republier les fichiers modifiés avant de pousser sur GitHub).
-- Portraits de Johan : seulement trois (choix de Johan) : `johan-demoncy.png` (base), `johan-accueil.jpg` (première photo de l'accueil) et `johan-regard.jpg` (Interlocuteur unique et Pourquoi je fais ce métier). Les deux derniers font environ 300 px de large : ne pas les afficher plus grands, sinon ils sont flous.
+- Portraits de Johan : seulement trois (choix de Johan) : `johan-demoncy.png` (base), `johan-accueil.jpg` (première photo de l'accueil) et `johan-regard.jpg` (Interlocuteur unique et Pourquoi je fais ce métier). Versions haute définition fournies par Johan le 14/12/2026 (environ 960 px de large).
 - Articles : `articles.html` (modèle de carte en commentaire), un fichier par article dans `articles/`.
 
 ## Publication (décidé le 14/12/2026)
