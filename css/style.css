@@ -1869,7 +1869,8 @@ section[id] {
 .section__cta { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
 @media (max-width: 760px) { .alloc__body { grid-template-columns: minmax(0, 1fr); padding: 1.25rem; } .alloc__row { grid-template-columns: minmax(0, 1fr) 3rem; } .alloc__row span { grid-column: 1 / -1; } }
 
-/* Portraits de Johan : cadrage sur le visage, vignettes carrées */
-.activity-grid--carre .activity-col__image,
-.steps-grid--carre .step-card__image { aspect-ratio: 1 / 1; }
-img[src*="image/johan-"] { object-position: 50% 10%; }
+/* Portraits de Johan (fichiers d'environ 300 px de large) : cadrage sur le visage,
+   jamais affichés plus grands que leur taille réelle, sinon ils deviennent flous */
+.activity-grid--carre .activity-col__image { aspect-ratio: 1 / 1; width: 100%; max-width: 296px; margin-left: auto; margin-right: auto; }
+img[src$="johan-accueil.jpg"], img[src$="johan-regard.jpg"] { object-position: 50% 10%; }
+.split-block__photo img[src$="johan-regard.jpg"] { width: 100%; max-width: 302px; margin: 0 auto; }
