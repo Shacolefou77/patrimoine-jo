@@ -26,6 +26,8 @@ Créé le 14/12/2026 à partir du site Æther Gestion Privée (dépôt `Shacolef
 - Le site Æther est en pause (hors ligne) pour le moment.
 
 ## Prochains ajouts possibles
+- **À faire avec Johan plus tard** : brancher le formulaire de contact (Formspree, comme pour l'ancien site) et y ajouter la mention sur les données ; revoir ensemble le quiz investisseur et la page Allocation (profils et pourcentages à aligner).
+- Choix de Johan (22/12/2026) : pas de FCPI/FIP ; LMNP présenté avec ses limites, SCPI préférées ; avertissement de risque et définition d'« indépendant » en petit dans le pied de page seulement ; rémunération expliquée dans `qui-suis-je.html#remuneration` ; longueur des pages inchangée pour l'instant ; champs XXXXX des mentions légales laissés tels quels.
 - Plus de simulateurs (succession, plus-value immobilière, frais…), premiers articles LinkedIn.
 
 ---
